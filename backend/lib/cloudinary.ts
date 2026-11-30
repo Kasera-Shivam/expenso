@@ -12,7 +12,7 @@ export const uploadAvatar = (buffer: Buffer, userId: string) =>
     cloudinary.uploader
       .upload_stream(
         {
-          public_id: `avatars/${userId}`,
+          public_id: `expenso/users/${userId}`,
           overwrite: true,
           invalidate: true,
           resource_type: "image",
