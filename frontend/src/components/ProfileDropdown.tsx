@@ -10,7 +10,7 @@ import {
 import { Avatar, AvatarFallback, AvatarImage } from "./ui/avatar";
 import { useAuth } from "@/context/AuthContext";
 import { LogOutIcon } from "lucide-react";
-import { NAV } from "./Header";
+import { NAV } from "@/lib/link";
 
 const ProfileDropdown = () => {
   const { user, logout } = useAuth();
